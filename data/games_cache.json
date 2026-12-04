@@ -4,8 +4,8 @@
   "today_upcoming": [],
   "tomorrow_upcoming": [],
   "warnings": [
-    "Erro ao obter jogos da NHL (2026-12-03): 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/schedule/2026-12-03",
-    "Erro ao obter jogos da NHL (2026-12-04): 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/schedule/2026-12-04"
+    "Erro ao obter jogos da NHL (2026-12-04): 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/schedule/2026-12-04",
+    "Erro ao obter jogos da NHL (2026-12-05): 429 Client Error: Too Many Requests for url: https://api-web.nhle.com/v1/schedule/2026-12-05"
   ],
-  "generated_at_utc": "2026-12-03T04:40:09.643748+00:00"
+  "generated_at_utc": "2026-12-04T05:45:53.703892+00:00"
 }
